@@ -1,0 +1,52 @@
+/********** Base Styles **********/
+
+/* Mobile Menu Dropdown Styling */
+#collapsable-nav {
+    background-color: #f0f0f0; 
+    border: 1px solid #333;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#collapsable-nav a {
+    color: #000;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+#collapsable-nav li {
+    border-bottom: 1px solid #000;
+    margin: 0 15px;
+}
+
+#collapsable-nav li:last-child {
+    border-bottom: none;
+}
+
+
+/********** Tall Section Styles **********/
+
+.tall-section {
+    /* Required height to force scrolling */
+    height: 1000px; 
+    
+    /* Distinguishing background color */
+    background-color: #cccccc; 
+    
+    padding: 20px;
+    border: 1px solid #000;
+    margin-top: 15px;
+}
+
+
+/********** Media Queries **********/
+
+/* Hide Navbar Toggle and Mobile Menu Items on Tablet and Desktop (>= 768px) */
+@media (min-width: 768px) {
+    .navbar-header button.navbar-toggle {
+        display: none !important;
+    }
+    #collapsable-nav ul.visible-xs {
+        display: none !important;
+    }
+}
